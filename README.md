@@ -12,8 +12,8 @@
   <a href="https://wa.me/918726385848">
     <img src="https://img.shields.io/badge/WhatsApp-%2B91--87263--85848-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="https://github.com/Awanish10/awanish-portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-awanish--portfolio-0b1120?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://awanish-portfolio-tau.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-awanish--portfolio--tau.vercel.app-0b1120?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
