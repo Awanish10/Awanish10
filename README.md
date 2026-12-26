@@ -15,6 +15,9 @@
   <a href="https://awanish-portfolio-tau.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-awanish--portfolio--tau.vercel.app-0b1120?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://www.linkedin.com/in/awanish-mishra-919885189/">
+    <img src="https://img.shields.io/badge/LinkedIn-awanish--mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://www.youtube.com/@awanishmishra2738">
     <img src="https://img.shields.io/badge/YouTube-%40awanishmishra2738-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
@@ -127,6 +130,7 @@ I'm a **Node.js Full Stack Developer** specializing in **high-concurrency backen
 - 📱 **Phone:** +91-87263-85848
 - 💬 **WhatsApp:** [+91-81768-58812](https://wa.me/918176858812)
 - 📍 **Location:** Noida, India
+- 💼 **LinkedIn:** [linkedin.com/in/awanish-mishra-919885189](https://www.linkedin.com/in/awanish-mishra-919885189/)
 - 💻 **GitHub:** [@Awanish10](https://github.com/Awanish10)
 - ▶️ **YouTube:** [@awanishmishra2738](https://www.youtube.com/@awanishmishra2738)
 
