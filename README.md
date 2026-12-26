@@ -9,8 +9,8 @@
   <a href="mailto:awanishkumarmishra8@gmail.com">
     <img src="https://img.shields.io/badge/Email-awanishkumarmishra8%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://wa.me/918726385848">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B91--87263--85848-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  <a href="https://wa.me/918176858812">
+    <img src="https://img.shields.io/badge/WhatsApp-%2B91--81768--58812-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="https://awanish-portfolio-tau.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-awanish--portfolio--tau.vercel.app-0b1120?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
@@ -113,7 +113,8 @@ I'm a **Node.js Full Stack Developer** specializing in **high-concurrency backen
 ### 📫 Connect With Me
 
 - 📧 **Email:** [awanishkumarmishra8@gmail.com](mailto:awanishkumarmishra8@gmail.com)
-- 📱 **Phone / WhatsApp:** [+91-87263-85848](https://wa.me/918726385848)
+- 📱 **Phone:** +91-87263-85848
+- 💬 **WhatsApp:** [+91-81768-58812](https://wa.me/918176858812)
 - 📍 **Location:** Noida, India
 - 💻 **GitHub:** [@Awanish10](https://github.com/Awanish10)
 
