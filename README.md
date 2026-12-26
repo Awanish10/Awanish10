@@ -15,6 +15,9 @@
   <a href="https://awanish-portfolio-tau.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-awanish--portfolio--tau.vercel.app-0b1120?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+  <a href="https://www.youtube.com/@awanishmishra2738">
+    <img src="https://img.shields.io/badge/YouTube-%40awanishmishra2738-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
 </p>
 
 </div>
@@ -110,6 +113,14 @@ I'm a **Node.js Full Stack Developer** specializing in **high-concurrency backen
 
 ---
 
+### 🎥 YouTube Tutorials & Playlists
+
+- **Channel:** [@awanishmishra2738](https://www.youtube.com/@awanishmishra2738)
+- 📺 **[Git & GitHub Complete Tutorial | Beginner to Advanced](https://www.youtube.com/playlist?list=PLc8jMaVma810)** — Version control & collaboration workflows
+- 🐧 **[Linux & Bash Scripting for Developers | Hindi Tutorials](https://www.youtube.com/playlist?list=PLYbxfKCuQbnI)** — Command line & shell scripting automation
+
+---
+
 ### 📫 Connect With Me
 
 - 📧 **Email:** [awanishkumarmishra8@gmail.com](mailto:awanishkumarmishra8@gmail.com)
@@ -117,6 +128,7 @@ I'm a **Node.js Full Stack Developer** specializing in **high-concurrency backen
 - 💬 **WhatsApp:** [+91-81768-58812](https://wa.me/918176858812)
 - 📍 **Location:** Noida, India
 - 💻 **GitHub:** [@Awanish10](https://github.com/Awanish10)
+- ▶️ **YouTube:** [@awanishmishra2738](https://www.youtube.com/@awanishmishra2738)
 
 <div align="center">
   <sub>Open to senior Node.js / Backend / Cloud roles & impactful engineering collaborations.</sub>
