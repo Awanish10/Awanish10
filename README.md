@@ -33,7 +33,9 @@ Node.js Full Stack Developer from **Noida, India** with **7.5+ years** building 
 
 - 🔭 **Currently:** Node.js Full Stack Developer at **[Vensysco Technologies](https://www.vensysco.com)** — serverless APIs (AWS Lambda), Amazon Cognito/IAM/OIDC, GitHub Actions CI/CD, Pulumi
 - 📈 **Scale Proven:** Built & scaled an AI-enabled exam platform at **[ThinkExam](https://www.thinkexam.com)** serving **300,000+ candidates** & validating **300,000+ offline Excel records**
-- ☁️ **Certifications:** Oracle Cloud Infrastructure Certified Architect **Professional** & **Associate**
+- ☁️ **Certifications:**
+  - [OCI Certified Architect **Professional**](https://awanish-portfolio-tau.vercel.app/certificates/oci-architect-professional.jpg) *(ID: `332830890OCICAP2026OPN` · Nov 2026 – Nov 2028)*
+  - [OCI Certified Architect **Associate**](https://awanish-portfolio-tau.vercel.app/certificates/oci-architect-associate.jpg) *(ID: `332830890OCI26CAA` · Sep 2026 – Sep 2028)*
 - 🎓 **Education:** MCA, Subharti University (2020)
 
 ---
